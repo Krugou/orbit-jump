@@ -43,13 +43,13 @@ html, body {
 #brand h1 { font-size: 13px; font-weight: 600; }
 #brand p { color: var(--dim); font-variant-numeric: tabular-nums; }
 
-#mute {
+#mute, #language {
   position: fixed;
   top: max(8px, env(safe-area-inset-top));
   right: max(8px, env(safe-area-inset-right));
   width: 44px;
   height: 44px;
-  padding: 11px;
+  padding: 0;
   border: 0;
   border-radius: 8px;
   background: none;
@@ -58,8 +58,11 @@ html, body {
   touch-action: manipulation;
 }
 
-#mute:hover { color: var(--ink); }
-#mute:focus-visible { outline: 1px solid var(--ink); outline-offset: -4px; }
+#mute { padding: 11px; }
+#language { right: calc(max(8px, env(safe-area-inset-right)) + 44px); font: inherit; }
+
+#mute:hover, #language:hover { color: var(--ink); }
+#mute:focus-visible, #language:focus-visible { outline: 1px solid var(--ink); outline-offset: -4px; }
 #mute svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 #mute .off, #mute[aria-pressed='true'] .on { display: none; }
 #mute[aria-pressed='true'] .off { display: inline; }

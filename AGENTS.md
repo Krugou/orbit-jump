@@ -16,10 +16,12 @@ Orbit Jump is a one-button arcade game: Vite, TypeScript and HTML5 Canvas, with 
 - `src/render.ts`: canvas drawing and visual effects.
 - `src/vector-text.ts`: stroke numerals used on the canvas.
 - `src/audio.ts`: Web Audio sounds.
+- `src/i18n.ts`: all player-facing text, in English and Finnish.
 - `src/main.ts`: input, prompts, saved data and the frame loop.
 
 ## Constraints
 
 - One input only: click, tap and Space all do the same thing.
 - Keep `base: './'` in `vite.config.ts`, since the site is served from a subpath.
+- Put player-facing text in `src/i18n.ts`, always in both languages.
 - Check changes at both phone and desktop sizes.
