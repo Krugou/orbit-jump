@@ -82,6 +82,7 @@ function showLanguage() {
   $('meta[name=description]').setAttribute('content', t.description);
   $('#stage').setAttribute('aria-label', t.playfield);
   $('#best-label').textContent = t.best;
+  $('#reset-scores').textContent = t.resetScores;
   muteEl.setAttribute('aria-label', t.mute);
   languageEl.setAttribute('aria-label', t.switchTo);
   languageEl.textContent = language === 'en' ? 'FI' : 'EN';
@@ -124,6 +125,14 @@ muteEl.addEventListener('click', (e) => {
   toggleMute();
   // After a mouse or touch click, hand Space back to the game.
   if (e.detail > 0) muteEl.blur();
+});
+$<HTMLButtonElement>('#reset-scores').addEventListener('click', (e) => {
+  // After a mouse or touch click, hand Space back to the game.
+  if (e.detail > 0) (e.currentTarget as HTMLButtonElement).blur();
+  if (!confirm(t.resetConfirm)) return;
+  best = 0;
+  save('best', '0');
+  showBest();
 });
 languageEl.addEventListener('click', (e) => {
   toggleLanguage();

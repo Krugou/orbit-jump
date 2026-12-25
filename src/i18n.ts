@@ -4,6 +4,8 @@ const en = {
   description: 'A one-button arcade game. Jump between orbits, dodge debris, chain sparks.',
   playfield: 'Orbit Jump playfield',
   best: 'Best',
+  resetScores: 'Reset scores',
+  resetConfirm: 'Reset your best score?',
   mute: 'Mute sound',
   /** Label of the switch, which names the other language in that language. */
   switchTo: 'Vaihda suomeksi',
@@ -22,6 +24,8 @@ const fi: Strings = {
   description: 'Yhden napin arcadepeli. Hypi kiertoradalta toiselle, väistä romua ja kerää kipinöitä.',
   playfield: 'Orbit Jump -pelikenttä',
   best: 'Ennätys',
+  resetScores: 'Nollaa tulokset',
+  resetConfirm: 'Nollataanko ennätyksesi?',
   mute: 'Mykistä äänet',
   switchTo: 'Switch to English',
   launch: (touch) => `Aloita ${touch ? 'napauttamalla' : 'klikkaamalla tai välilyönnillä'}`,
